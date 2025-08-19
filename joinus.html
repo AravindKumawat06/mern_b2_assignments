@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Join Agentblazer</title>
+</head>
+<body>
+    <header>
+        <div class="logo-section">
+            <a href="welcome.html"><img class="ab-logo" src="/agent_blazer/image/logo-ab.png" alt="agentblazer-logo"></a>
+            <h1>Agentblazer</h1>
+            <!-- Club text to be added after Agentbalzer using pseudo class -->
+        </div>
+    </header>
+    <main>
+        <form action="members.html">
+            <div class="info-feild">
+                <div>
+                    <label for="std-name">Enter Your Name<span class="star">*</span></label>
+                    <input type="text" id="std-name" name="member-name"  maxlength="20">
+                </div>
+                <div>
+                    <label for="std-mail-clg">Enter Your college Mail <span class="star">*</span></label>
+                    <input type="text" id="std-mail-clg" name="member-mail"  maxlength="30">
+                </div>
+                <div >
+                    <label for="std-per-mail">Enter Your Personal Mail</label>
+                    <input type="text" id="std-per-mail"  maxlength="30">
+                </div>
+                <div >
+                    <label for="std-roll">Enter Your Roll Number<span class="star">*</span></label>
+                    <input type="text" id="std-roll" name="member-rollno"  maxlength="10">
+                </div>
+                <div class="gender-join">
+                    <input type="radio" name="gender" value="male" id="male"> <label for="male">Male</label>
+                    <input type="radio" name="gender" value="female" id="female"><label for="female">Female</label>
+                </div>
+                <div>
+                    <label for="select">Branch<span class="star">*</span></label>
+                    <select name="member-branch" id="member-branch" >
+                        <option value="0">-- Select Branch --</option>
+                        <option value="CSE">CSE</option>
+                        <option value="CSE - CS">CSE - CS</option>
+                        <option value="CSE - DS">CSE - DS</option>
+                        <option value="AI">AI</option>
+                        <option value="AI & ML">AI & ML</option>
+                        <option value="CIVIL">CIVIL</option>
+                        <option value="MECHANICAL">MECHANICAL</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="select">Year<span class="star">*</span></label>
+                    <select name="member-year" id="member-year">
+                        <option value="0">-- Select Year --</option>
+                        <option value="1">1st Year</option>
+                        <option value="2">2nd Year</option>
+                        <option value="3">3rd Year</option>
+                        <option value="4">4th Year</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="member-role">Select Role<span class="star">*</span></label>
+                    <select name="member-role" id="member-role">
+                        <option value="0">-- Select Role --</option>
+                        <option value="President">President</option>
+                        <option value="Vice President">Vice President</option>
+                        <option value="Secretary">Secretary</option>
+                        <option value="Treasure">Treasure</option>
+                        <option value="Joint Secretary">Joint Secretary</option>
+                        <option value="Event Coordinator">Event Coordinator</option>
+                        <option value="Technical Lead">Technical Lead</option>
+                        <option value="Design & Media Head">Design & Media Head</option>
+                        <option value="Public Relations Officer">Public Relations Officer</option>
+                        <option value="Content Writer">Content Writer</option>
+                        <option value="Logistics Coordinator">Logistics Coordinator</option>
+                        <option value="Volunteer">Volunteer</option>
+                        <option value="Membe">Member</option>
+                    </select>
+                </div>
+                 <div class="gender-join">
+                    <input type="checkbox" id="check1">
+                    <label for="check1">Terms & conditions Apply</label>
+                </div>
+                <button class="btn-primary btn-secondary btn-submit" onclick="addMember()" >Submit</button>
+            </div>
+           
+        </form>
+    </main>
+    
+    <footer >
+        <div class="page-2-footer">
+            <p>&copy All Rights Reserved @2025 , Agentblazer, Anurag Unversity, Hyderabad</p>
+        </div>
+    </footer>
+    <script>
+        function addMember(){
+            localStorage.setItem('name',document.getElementById('std-name').value);
+                     localStorage.setItem('roll',document.getElementById('std-roll').value);
+                     localStorage.setItem('branch',document.getElementById('member-branch').value);
+            
+            localStorage.setItem('year',document.getElementById('member-year').value);
+                    localStorage.setItem('role',document.getElementById('member-role').value);
+                  
+        }
+        
+        
+    </script>
+</body>
+</html>

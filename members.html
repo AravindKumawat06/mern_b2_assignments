@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Agentblazer Members</title>
+</head>
+<body>
+    <header>
+        <div class="logo-section">
+            <a href="welcome.html"><img class="ab-logo" src="/agent_blazer/image/logo-ab.png" alt="agentblazer-logo"></a>
+            <h1>Agentblazer</h1>
+            <!-- Club text to be added after Agentbalzer using pseudo class -->
+        </div>
+    </header>
+    <hr>
+    <h1 style="text-align: center;">Agentblazer Club Members</h1>
+    <button onclick="addRequest()" style="margin: 1rem auto; padding:1rem" class="btn-primary btn-secondary" >Add Request</button>
+    <main>
+        <table border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>Role</th>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                    <th>Branch</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody class="table-body">
+                <tr>
+                    <td>Co-Ordinator</td>
+                    <td>Vikas Bandaru</td>
+                    <td>000111</td>
+                    <td>Placement</td>
+                    <td>Manager(2023)</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    
+    <script>
+        // Load table from localStorage when page loads
+        document.addEventListener("DOMContentLoaded", loadTable);
+
+        function addRequest() {
+            // Example: here we fetch values from localStorage (like your current method)
+            const member = {
+                role: localStorage.getItem("role"),
+                name: localStorage.getItem("name"),
+                roll: localStorage.getItem("roll"),
+                branch: localStorage.getItem("branch"),
+                year: localStorage.getItem("year"),
+            };
+
+            if (!member.name || !member.roll) {
+                alert("No member data found in localStorage!");
+                return;
+            }
+
+            // Get old array or create new
+            let members = JSON.parse(localStorage.getItem("members")) || [];
+
+            // Add new member
+            members.push(member);
+            localStorage.setItem("members", JSON.stringify(members));
+            loadTable();
+        }
+
+        function loadTable() {
+            const body = document.querySelector(".table-body");
+            body.innerHTML = `
+                <tr>
+                    <td>Co-Ordinator</td>
+                    <td>Vikas Bandaru</td>
+                    <td>000111</td>
+                    <td>Placement</td>
+                    <td>Manager(2023)</td>
+                </tr>
+            `;
+
+            let members = JSON.parse(localStorage.getItem("members")) || [];
+
+            members.forEach(m => {
+                const tr = document.createElement("tr");
+
+                tr.innerHTML = `
+                    <td>${m.role}</td>
+                    <td>${m.name}</td>
+                    <td>${m.roll}</td>
+                    <td>${m.branch}</td>
+                    <td>${m.year}</td>
+                `;
+
+                body.appendChild(tr);
+            });
+        }
+    </script>
+</body>
+</html>

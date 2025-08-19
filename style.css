@@ -1,0 +1,352 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    font-size: 62.5%;
+    
+}
+
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    --text-small: 1.2rem;
+    --text-sm: 1.4rem;
+    --text-md: 1.6rem;
+    --text-large: 1.8rem;
+
+    --heading-h1: 2.4rem;
+    --heading-h2: 2.2rem;
+    --heading-h3: 2.0rem;
+    --heading-h4: 1.8rem;
+}
+
+a {
+    text-decoration: none;
+    font-size: var(--text-sm);
+}
+
+h1 {
+    font-size: var(--heading-h1);
+}
+
+h2 {
+    font-size: var(--heading-h2);
+}
+
+h3 {
+    font-size: var(--heading-h3);
+}
+
+h4 {
+    font-size: var(--heading-h4);
+}
+
+p {
+    font-size: var(--text-sm);
+}
+
+.ab-logo {
+    width: 10rem;
+    /* height: 5rem; */
+    margin-top: 0.8rem;
+    border-radius: 50%;
+}
+
+.ab-logo-2 {
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+}
+
+    /* Login   ->  page - 1 */
+
+.main-login-page-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding: 2rem;
+}
+
+#heading span {
+    color: #7048e8;
+}
+
+.identifiying-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem;
+}
+
+#user-student, #user-member, #user-faculty {
+    padding: 1rem;
+    width: 15rem;
+    height: 5rem;
+}
+
+/* page-1-footer */
+
+
+.page-1-footer p {
+    position: fixed;
+    bottom: 0rem;
+    text-align: center;
+    padding: 0.4rem;
+    margin: 0 auto;
+    background-color: #7048e8;
+    color: whitesmoke;
+    width: 100%;
+    
+}
+
+p {
+    font-size: var(--text-small);
+}
+
+    /* common section for 3 logins */
+
+.logo-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-section h1 {
+    color: #7048e8;
+}
+
+/* Announcements */
+
+.outer-announcements {
+    padding: 1rem;
+    margin: 1rem;
+}
+
+.outer-announcements img , .event-img {
+    width:5rem;
+    height: 5rem;
+    background-color: #7048e8;
+    border-radius: 0.4rem;
+}
+
+.announce-content {
+    margin: 1rem;
+}
+
+.announce-heading {
+    display: flex;
+    align-items: center;
+
+}
+
+
+
+    /* Student-page */
+
+
+
+/* student Navbar */
+
+.profile-logo {
+    width: 5rem;
+    background-color: whitesmoke;
+    border: 1px solid #7048e8;
+    border-radius: 50%;
+}
+.student-upcoming-events {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+}
+
+.student-upcoming-events img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.student-upcoming-events img:hover {
+    transform: scale(1.05);
+}
+
+
+.student-navbar-top-section {
+    background-color:#7048e8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+.student-navigator {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1rem;
+}
+
+#join, #student-member, #achivements, #about-us {
+    width: 10rem;
+    height: 3rem;
+}
+
+p {
+    font-size: var(--text-small);
+}
+/* student-hero-section */
+
+
+
+.student-heading {
+    padding: 1rem;
+    margin: 1rem;
+}
+
+/* student page-2-footer */
+.page-2-footer {
+    background-color: #7048e8;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    text-align: center;
+    color: whitesmoke;
+}
+
+
+
+/* Join us - form */
+
+form {
+    background-color: #7048e8;
+    width: 80%;
+    margin: 4rem auto;
+    border-radius: 1rem;
+}
+
+.info-feild {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+label {
+    display: block;
+    font-size: var(--text-md);
+    color: whitesmoke;
+    margin: 0.8rem;
+}
+
+input[type = "text"] {
+    display: block;
+    width: 98%;
+    margin: 0.5rem auto;
+    border-radius: 5px;
+    outline: none;
+    padding: 2px;
+}
+
+select{
+    display: block;
+    width: 98%;
+    margin: 0.5rem auto;
+    padding: 2px;
+}
+
+.gender-join {
+    display: flex;
+    margin-left: 1rem;
+    padding: 0;
+    margin: 0;
+    margin-left: 1rem;
+}
+
+.btn-submit {
+    padding: 0.5rem;
+    width: 10%;
+    margin: 1rem auto;
+
+}
+
+
+    /* member page */
+table,tr {
+    border-collapse: collapse;
+    border: 1px solid;
+    margin: 1rem auto;
+    width: 80%;
+    font-size: var(--text-md);
+}
+td {
+    padding: 1rem;
+    margin: 0.4rem;
+    color: #7048e8;
+    background-color: whitesmoke;
+    text-align: justify;
+}
+
+    /* Achivements */
+
+.achievements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.achievement-card {
+    display: flex;
+    flex-direction: column;
+    width:50%;
+    border: 2px solid black ;
+    color: whitesmoke;
+    background-color: #7048e8;
+    border-radius: 1rem;
+    padding: 3rem;
+    box-shadow: 1px 1px 1px 1px black;
+    cursor: pointer;
+}
+
+.achievement-card:hover {
+    transform:scale(1.05);
+     color: #7048e8;
+    background-color: whitesmoke ;
+
+}
+/* button structure */
+
+.btn-primary {
+    border: 2px solid whitesmoke;
+    border-radius: 0.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-secondary {
+    color: whitesmoke;
+    background-color:#7048e8;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    color: #7048e8;
+    background-color:whitesmoke;
+}
+
+.btn-secondary:hover {
+    border: 2px solid #7048e8;
+}
+
